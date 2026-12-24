@@ -1,0 +1,9 @@
+{
+  "name": "Учёт продаж запчастей",
+  "short_name": "Учёт продаж",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#172b4d",
+  "lang": "ru"
+}
